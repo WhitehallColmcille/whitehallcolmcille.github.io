@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WCC Juvenile Handbook Portal</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+ 
+</head>
+<body class="overflow-x-hidden">
+    <div id="navigation-container"></div>
+  
+    <!-- Main Landing Page Content -->
+    <main class="p-4 sm:p-6 md:p-12 max-w-3xl mx-auto">
+        <p class="mb-4 text-left">
+            The pitch co-ordinator (contact details below) publishes a weekly schedule that incorporates allocated training slots on all pitches and factors in that week's fixtures and any playability and seasonal factors. Any additional changes or requests should be made directly to the pitch co-ordinator. An up to date spreadhseet with the pitch schedule for the week is available on the club website and also linked below.
+        </p>
+         <p class="mb-4 text-left">
+            
+            Sean Hogan
+        <a href="tel:+353851743592" class="text-blue-600 hover:text-blue-800 underline">
+                    +353851743592
+                </a>
+        <div class="mt-6">
+            <a href="https://docs.google.com/spreadsheets/d/1cCwhywJipHCav7OyAiOqs7ZlrTqhCrWf-0DJoy6c_m0/edit" 
+             class="inline-block text-blue-600 hover:text-blue-800 font-medium underline">
+            Current pitch schedule
+            </a>
+        </div>
+                <div class="mt-6">
+            <a href="https://alerts.dublincity.ie/" 
+             class="inline-block text-blue-600 hover:text-blue-800 font-medium underline">
+            Sign up for Dubolin City Council playability alerts
+            </a>
+        </div>
+
+    </main>
+   <script>
+        fetch('./nav.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('navigation-container').innerHTML = data;
+                // Load script.js AFTER navigation is inserted
+                const script = document.createElement('script');
+                script.src = './script.js';
+                document.body.appendChild(script);
+            });
+    </script>
+</body>
+   
+</html>

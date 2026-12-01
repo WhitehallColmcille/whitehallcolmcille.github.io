@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WCC Juvenile Handbook Portal</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+ 
+</head>
+<body class="overflow-x-hidden">
+    <div id="navigation-container"></div>
+  
+    <!-- Main Landing Page Content -->
+<main class="p-4 sm:p-6 md:p-12 max-w-3xl mx-auto">
+
+         <br>
+            <ol>
+                <li>
+                    <strong>Eircode</strong> – D17 DW32
+                </li>
+                <br>      
+                <li>
+                    <strong>Google Maps Link </strong> – 
+                    <a href="https://maps.app.goo.gl/Hmua19eTie4M7yLo6" 
+                        class="inline-block text-blue-600 hover:text-blue-800 font-medium underline"> 
+                    Belcamp (Pitch 3)
+                    </a>
+                </li>
+                <br>
+                <li>
+                    <strong>Facilities</strong> – Belcamp Pitch 3 is a full sized, grass, adult pitch. Flags and nets are stored on site in a lock up. Dublin City Council makes the call as to whether the pitch is playable in winter or not.
+                </li>
+                <br>
+                <li>
+                    <strong>Parking</strong> – Parking is available outside the park along the side of the road. It is a residential area so consideration should be made when parking.
+                </li>
+            </ol> 
+           
+        </div> 
+</main>
+   <script>
+        fetch('./nav.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('navigation-container').innerHTML = data;
+                // Load script.js AFTER navigation is inserted
+                const script = document.createElement('script');
+                script.src = './script.js';
+                document.body.appendChild(script);
+            });
+    </script>
+</body>
+   
+</html>

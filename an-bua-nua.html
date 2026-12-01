@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WCC Juvenile Handbook Portal</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+ 
+</head>
+<body class="overflow-x-hidden">
+    <div id="navigation-container"></div>
+    <div class="p-4 sm:p-6">
+    <div class="overflow-x-auto">
+        <p class="text-left">
+            The Bua Nua Nursery Programme at Whitehall Colmcille GAA Club is our introductory GAA programme for children aged 4–7 years. It is the first step for young players beginning their journey in Gaelic Games and becoming part of our club community.
+            Through fun, games and movement-based activities, children develop key skills such as running, jumping, throwing, kicking, catching and striking, while building confidence, friendships and a love for sport.
+            Bua Nua is about participation, fun and community, helping children take their first steps into Gaelic Games and into the Whitehall Colmcille family.        
+        </p>
+    </div>  
+
+    <div class="mt-6">
+            <a href="https://whitehallcolmcille.ie/about-us/an-bua-nua-nursery-section/" 
+             class="inline-block text-blue-600 hover:text-blue-800 font-medium underline">
+            More details
+            </a>
+    </div>
+        
+    </div>
+    </div>
+ 
+   <script>
+        fetch('./nav.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('navigation-container').innerHTML = data;
+                // Load script.js AFTER navigation is inserted
+                const script = document.createElement('script');
+                script.src = './script.js';
+                document.body.appendChild(script);
+            });
+    </script>
+</body>
+   
+</html>

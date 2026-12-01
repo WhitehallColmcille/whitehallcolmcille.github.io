@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WCC Juvenile Handbook Portal</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+ 
+</head>
+<body class="overflow-x-hidden">
+    <div id="navigation-container"></div>
+  
+    <!-- Main Landing Page Content -->
+<main class="p-4 sm:p-6 md:p-12 max-w-3xl mx-auto">
+
+         <br>
+            <ol>
+                <li>
+                    <strong>Eircode</strong> – D09 T769
+                </li>
+                <br>      
+                <li>
+                    <strong>Google Maps Link </strong> – 
+                    <a href="https://maps.app.goo.gl/JTiFvvvSd8VRWCfP7" 
+                        class="inline-block text-blue-600 hover:text-blue-800 font-medium underline"> 
+                    Ellenfield Park
+                    </a>
+                </li>
+                <br>
+                <li>
+                    <strong>Facilities</strong> – Ellenfield Park consists of 3 different sized grass pitches for use up to U16 games and training. All pitches can be reconfigured for Go Games set up with goalposts, nets and flags stored on site. There is a toilet in the pavillion at the Church Wall. Dublin City Council makes the call as to whether the pitches are playable in winter or not.
+                </li>
+                <br>
+                <li>
+                    <strong>Parking</strong> – Ellenfield is in a residential area so all WCC teams and visiting teams are asked to park in the Church Car Park. 
+                </li>
+            </ol> 
+         <div class="mt-6">
+                    <a href="https://maps.app.goo.gl/uyhPJE4vytnDUxmE6" 
+                        class="inline-block text-blue-600 hover:text-blue-800 font-medium underline"> 
+                    Church Car Park
+                    </a>
+           
+        </div> 
+</main> 
+   <script>
+        fetch('./nav.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('navigation-container').innerHTML = data;
+                // Load script.js AFTER navigation is inserted
+                const script = document.createElement('script');
+                script.src = './script.js';
+                document.body.appendChild(script);
+            });
+    </script>
+</body>
+   
+</html>

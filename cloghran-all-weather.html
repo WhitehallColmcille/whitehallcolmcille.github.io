@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WCC Juvenile Handbook Portal</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+ 
+</head>
+<body class="overflow-x-hidden">
+    <div id="navigation-container"></div>
+  
+    <!-- Main Landing Page Content -->
+<main class="p-4 sm:p-6 md:p-12 max-w-3xl mx-auto">
+
+         <br>
+            <ol>
+                <li>
+                    <strong>Eircode</strong> – K67 VK73
+                </li>
+                <br>      
+                <li>
+                    <strong>Google Maps Link </strong> – 
+                    <a href="https://maps.app.goo.gl/8NYPMpfRRWvZ1Z4t9" 
+                        class="inline-block text-blue-600 hover:text-blue-800 font-medium underline"> 
+                    Cloghran All Weather
+                    </a>
+                </li>
+                <br>
+                <li>
+                    <strong>Facilities</strong> – Cloghran's All Weather pitch is approx 83m by 43m and can be used for training and can host Go Games with 3 small permanent pitches side by side or up to under 12 matches at it's full length.
+                </li>
+                <br>
+                <li>
+                    <strong>Parking</strong> – Cloghran has parking on site for 37 cars and can be busy particularly at times of change over between training and matches. 
+                </li>
+            </ol> 
+           
+        </div> 
+</main> 
+   <script>
+        fetch('./nav.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('navigation-container').innerHTML = data;
+                // Load script.js AFTER navigation is inserted
+                const script = document.createElement('script');
+                script.src = './script.js';
+                document.body.appendChild(script);
+            });
+    </script>
+</body>
+   
+</html>

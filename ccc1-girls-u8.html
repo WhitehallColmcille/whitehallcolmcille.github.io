@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WCC Juvenile Handbook Portal</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+ 
+</head>
+<body class="overflow-x-hidden">
+    <div id="navigation-container"></div>
+  
+    <!-- Main Landing Page Content -->
+<main class="p-4 sm:p-6 md:p-12 max-w-3xl mx-auto">
+        <p class="mb-4 text-left">
+            Whitehall Colmcille has a proud and growing tradition in Ladies Gaelic Football and Camogie, providing girls with the opportunity to play, learn and enjoy Gaelic games in a fun, safe and inclusive environment. Our aim is to help every player develop their skills, build confidence and create lifelong friendships while fostering a love of our games, bringing as many girls through to play adult as possible. 
+            <br><br>
+            Our Ladies Football teams compete under the guidance of Dublin LGFA, while our Camogie teams are affiliated to the Dublin Camogie Board. Coaches, mentors and parents should familiarise themselves with the rules, regulations and player development pathways set out by both governing bodies.
+            <br><br>
+            For our youngest age groups, all games are played under the Go Games philosophy, placing the emphasis on participation, enjoyment and player development rather than results. As players progress into competitive grades, all fixtures are governed by the relevant CCC2 Regulations issued by Dublin LGFA and Dublin Camogie. 
+        </p>
+        <p class="mb-4 text-left">
+            CCC1 is the Dublin County Board body responsible for the organisation and administration of the younger juvenile age grades (Under 8 to Under 12) in Dublin GAA. It plays a central role in ensuring that games for children are run in a fair, structured and child-centred way. Under 8 to Under 11 operate on a Go Games blitz basis and graded individual team competitions start at Uunder 12.
+        </p>
+        <p class="text-left">
+            Their key responsibilities are as follows:
+         </p>
+         <br>
+            <ol>
+                <li>
+                    •  Organises and administers juvenile games/competitions.
+                </li>
+                
+                <li>
+                    •  Plans and publishes fixtures across football and camogie.
+                </li>
+                <li>
+                     •  Oversees team grading to ensure balanced and development-appropriate games.
+                </li>
+                <li>
+                    •  Implements Go Games principles with an emphasis on participation and enjoyment.
+                </li>
+                <li>
+                    •  Ensures compliance with age eligibility and competition regulations.
+                </li>
+               <li>
+                  •  Manages rescheduling, walkovers, and competition-related issues.
+                </li>
+                <li>
+                  •  Communicates rules, updates, and circulars to club juvenile secretary.
+                </li>
+                <li>
+                  •  Handles objections or disputes relating to CCC1 competitions.
+                </li>
+                <br>
+            </ol> 
+
+        <p class="text-left">
+            A link to CCC1 regulations can be found below and there are many other resources related to CCC1 activities on the Dublin GAA website:
+        </p>
+
+         <div class="mt-6">
+            <a href="https://www.dublingaa.ie/resources?category=Regulations" 
+             class="inline-block text-blue-600 hover:text-blue-800 font-medium underline">
+            Full CCC1 Regulations
+            </a>
+           
+        </div> 
+</main>
+   <script>
+        fetch('./nav.html')
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById('navigation-container').innerHTML = data;
+                // Load script.js AFTER navigation is inserted
+                const script = document.createElement('script');
+                script.src = './script.js';
+                document.body.appendChild(script);
+            });
+    </script>
+</body>
+   
+</html>
